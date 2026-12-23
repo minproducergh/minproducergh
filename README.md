@@ -1,25 +1,35 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:052e16,100:000000&height=220&section=header&text=MinProducer%20Reborn&fontSize=52&fontColor=22c55e&animation=fadeIn&fontAlignY=38&desc=%3E%20whoami%20%E2%80%94%20IT%20t%E1%BB%B1%20do%2C%20t%E1%BB%B1%20ch%E1%BB%A7&descAlignY=58&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:052e16,70:14532d,100:000000&height=240&section=header&text=MinProducer%20Reborn&fontSize=56&fontColor=22c55e&animation=fadeIn&fontAlignY=36&desc=%3E%20whoami%20%E2%80%94%20IT%20t%E1%BB%B1%20do%2C%20t%E1%BB%B1%20ch%E1%BB%A7%20%7C%20code%20by%20day%2C%20drive%20by%20night&descAlignY=56&descSize=16" width="100%" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=22C55E&center=true&vCenter=true&width=760&lines=%24+whoami+%E2%86%92+minproducergh;%24+status+%E2%86%92+reborn%2C+old+account+terminated;%24+day+%E2%86%92+code;%24+night+%E2%86%92+drive;%24+passion+%E2%86%92+history)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=800&color=22C55E&center=true&vCenter=true&width=820&lines=%24+whoami+%E2%86%92+minproducergh;%24+status+%E2%86%92+reborn%2C+old+account+terminated;%24+day+%E2%86%92+code;%24+night+%E2%86%92+drive;%24+passion+%E2%86%92+history;%24+echo+%22still+building%22)](https://git.io/typing-svg)
 
 <img src="https://komarev.com/ghpvc/?username=minproducergh&label=visitors&color=22c55e&style=flat-square" alt="Profile views" />
 <img src="https://img.shields.io/github/followers/minproducergh?label=followers&style=flat-square&color=052e16&labelColor=000000" alt="Followers" />
+<img src="https://img.shields.io/badge/status-reborn-22c55e?style=flat-square&labelColor=000000" alt="Status reborn" />
+<img src="https://img.shields.io/badge/mode-code%20%2F%20drive-22c55e?style=flat-square&labelColor=000000" alt="Mode code drive" />
 
 </div>
 
 ```bash
 $ whoami
 minproducergh — MinProducer Reborn
+
 $ cat about.txt
 IT tự do, tự chủ. 5 năm phần mềm.
 Ban ngày code, ban đêm chạy xe.
 Chỉ là một con người đam mê Lịch sử.
+
 $ ls projects/
-SuArena/  ExamMixer-AI/  Dub-Studio/  automation/  home-lab/
+SuArena/  ExamMixer-AI/  VieNeu-Dub-Studio/  inDriver-SuperMod/  automation/  home-lab/  zalo-crm/
+
 $ echo $LOCATION
 Đà Nẵng — Hội An, Việt Nam
+
+$ ./run.sh --mode=reborn
+[ok] old account terminated
+[ok] new chapter loaded
+[ok] still building
 ```
 
 ---
@@ -34,24 +44,34 @@ Mình là **IT tự do, tự chủ**, 5 năm làm phần mềm. Ban ngày code, 
 - Tác giả **ExamMixer AI** — trộn đề kiểm tra tự động cho giáo viên
 - Tự host gần như mọi thứ: server nhà, n8n, Dub Studio lồng tiếng AI
 - Thích đào sâu: reverse engineering, automation, AI agent, hệ thống tự vận hành
+- Đà Nẵng — Hội An, Việt Nam
 
 ---
 
 ## Đang làm gì
 
-| Dự án | Mô tả |
-| --- | --- |
-| **SuArena** | Game học tập THPT, 4 game, nội dung bám sách giáo khoa |
-| **ExamMixer AI** | Trộn đề, đảo đáp án, xuất bản in cho giáo viên |
-| **VieNeu Dub Studio** | Lồng tiếng Việt bằng AI, tự host trên PC nhà |
-| **Automation** | n8n, Zalo/Facebook agent cho doanh nghiệp nhỏ Hội An — Đà Nẵng |
-| **Home lab** | Server nhà, Caddy, Docker, Tailscale, mọi thứ tự vận hành |
+| Dự án | Mô tả | Trạng thái |
+| --- | --- | --- |
+| **SuArena** | Nền tảng game học tập THPT, 4 game, Lịch sử trước, nội dung bám sách giáo khoa | Đang xây bản hoàn thiện |
+| **ExamMixer AI** | Trộn đề, đảo đáp án, xuất bản in cho giáo viên | Đang dùng |
+| **VieNeu Dub Studio** | Lồng tiếng Việt bằng AI, tách vocal, bóc phụ đề, tự host trên PC nhà | Đang chạy |
+| **inDriver SuperMod** | Công cụ hỗ trợ tài xế inDrive: lọc cuốc, autobid, bản đồ, trợ lý AI trả lời khách | Đang phát triển |
+| **Zalo CRM / canh cuốc** | Listener Zalo 24/7, báo cuốc khớp giá, quản lý lead và chăm sóc khách | Đang vận hành |
+| **Automation** | n8n, Zalo/Facebook agent cho doanh nghiệp nhỏ Hội An — Đà Nẵng | Nhận việc |
+| **Báo cuốc khớp giá** | App báo cuốc theo giá, quãng đường đón và giá mỗi km | Đang dùng |
+| **EV Sound Simulator** | Web giả lập tiếng động cơ cho xe điện, chạy trên điện thoại | Đang hoàn thiện |
+| **History Slide Builder** | Bộ công cụ dựng slide Lịch sử, ảnh minh chứng thật, ghi bài và lời giảng tách rõ | Đang dùng |
+| **Home lab** | Server nhà, Caddy, Docker, Tailscale, n8n, mọi thứ tự vận hành | 24/7 |
 
 ---
 
 ## Công nghệ
 
 <div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,nodejs,react,nextjs,docker,linux,postgres,git,github,vscode&theme=dark&perline=12" alt="Skill icons" />
+
+<br />
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=22c55e)
 ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=22c55e)
@@ -64,8 +84,6 @@ Mình là **IT tự do, tự chủ**, 5 năm làm phần mềm. Ban ngày code, 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=22c55e)
 ![n8n](https://img.shields.io/badge/n8n-000000?style=for-the-badge&logo=n8n&logoColor=22c55e)
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,nodejs,react,nextjs,docker,linux,postgres,git,github,vscode&theme=dark" alt="Skill icons" />
-
 </div>
 
 ---
@@ -74,22 +92,19 @@ Mình là **IT tự do, tự chủ**, 5 năm làm phần mềm. Ban ngày code, 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=minproducergh&show_icons=true&hide_border=true&bg_color=000000&title_color=22c55e&icon_color=22c55e&text_color=bbf7d0&border_color=052e16" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=minproducergh&layout=compact&hide_border=true&bg_color=000000&title_color=22c55e&text_color=bbf7d0" height="165" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=minproducergh&show_icons=true&hide_border=true&bg_color=000000&title_color=22c55e&icon_color=22c55e&text_color=bbf7d0&ring_color=22c55e" height="175" alt="GitHub stats" />
 
-<img src="https://streak-stats.demolab.com/?user=minproducergh&hide_border=true&background=000000&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&sideLabels=BBF7D0&dates=86EFAC" alt="GitHub streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=minproducergh&hide_border=true&bg_color=000000&color=22c55e&line=16a34a&point=ffffff&area=true&area_color=052e16" width="100%" alt="Activity graph" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=minproducergh&theme=matrix&no-frame=true&no-bg=true&column=7" alt="GitHub trophies" />
+<img src="https://streak-stats.demolab.com/?user=minproducergh&hide_border=true&background=000000&ring=22C55E&fire=22C55E&currStreakLabel=22C55E&sideLabels=BBF7D0&dates=86EFAC&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/minproducergh/minproducergh/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/minproducergh/minproducergh/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/minproducergh/minproducergh/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/minproducergh/minproducergh/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 </div>
+
+> Rắn đóng góp cần workflow trong repo này chạy một lần để sinh SVG. File workflow đi kèm: `.github/workflows/snake.yml`.
 
 ---
 
@@ -124,7 +139,12 @@ Mình là **IT tự do, tự chủ**, 5 năm làm phần mềm. Ban ngày code, 
 - **SuArena** — a learning-game platform for Vietnamese high-school students, History first
 - **ExamMixer AI** — automatic exam shuffling for teachers
 - **VieNeu Dub Studio** — Vietnamese AI dubbing, self-hosted at home
+- **inDriver SuperMod** — a driver-assist tool for inDrive: ride filtering, autobid, maps, and an AI assistant for passenger replies
+- **Zalo CRM / ride watcher** — a 24/7 Zalo listener that spots well-priced rides and manages leads
 - **Automation** — n8n and messaging agents for small businesses in Hoi An and Da Nang
+- **Ride Price Alert** — alerts for rides by fare, pickup distance, and price per kilometre
+- **EV Sound Simulator** — an engine-sound simulator for electric cars, running on a phone
+- **History Slide Builder** — tooling for History lesson decks with real evidence images
 - **Home lab** — my own server, Caddy, Docker, Tailscale, everything self-run
 
 *Freelance software engineer, 5 years in. Driver by night. History lover. Builder.*
@@ -163,8 +183,9 @@ Mình là **IT tự do, tự chủ**, 5 năm làm phần mềm. Ban ngày code, 
 ```bash
 $ echo "code, drive, repeat."
 code, drive, repeat.
+$ exit 0
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:052e16,100:000000&height=120&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,35:052e16,70:14532d,100:000000&height=140&section=footer" width="100%" />
 
 </div>
