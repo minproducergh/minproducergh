@@ -131,6 +131,33 @@ Mình là **IT tự do, tự chủ**, 5 năm làm phần mềm. Ban ngày code, 
 
 ---
 
+## Kết nối với mình
+
+<div align="center">
+
+[![Website](https://img.shields.io/badge/Website-minproducerdn.com-000000?style=for-the-badge&logo=googlechrome&logoColor=22c55e)](https://minproducerdn.com)
+[![Instagram](https://img.shields.io/badge/Instagram-minproducer__ig-000000?style=for-the-badge&logo=instagram&logoColor=22c55e)](https://instagram.com/minproducer_ig)
+[![YouTube](https://img.shields.io/badge/YouTube-minproducer__yt-000000?style=for-the-badge&logo=youtube&logoColor=22c55e)](https://youtube.com/@minproducer_yt)
+[![TikTok](https://img.shields.io/badge/TikTok-minproducer__tiktok-000000?style=for-the-badge&logo=tiktok&logoColor=22c55e)](https://tiktok.com/@minproducer_tiktok)
+[![GitHub](https://img.shields.io/badge/GitHub-minproducergh-000000?style=for-the-badge&logo=github&logoColor=22c55e)](https://github.com/minproducergh)
+
+</div>
+
+- Website: [minproducerdn.com](https://minproducerdn.com)
+- Instagram: [@minproducer_ig](https://instagram.com/minproducer_ig)
+- YouTube: [@minproducer_yt](https://youtube.com/@minproducer_yt)
+- TikTok: [@minproducer_tiktok](https://tiktok.com/@minproducer_tiktok)
+
+## Connect with me
+
+- Website: [minproducerdn.com](https://minproducerdn.com)
+- Instagram: [@minproducer_ig](https://instagram.com/minproducer_ig)
+- YouTube: [@minproducer_yt](https://youtube.com/@minproducer_yt)
+- TikTok: [@minproducer_tiktok](https://tiktok.com/@minproducer_tiktok)
+- GitHub: [@minproducergh](https://github.com/minproducergh)
+
+---
+
 <div align="center">
 
 ```bash
