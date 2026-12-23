@@ -104,7 +104,6 @@ Mình là **IT tự do, tự chủ**, 5 năm làm phần mềm. Ban ngày code, 
 
 </div>
 
-> Rắn đóng góp cần workflow trong repo này chạy một lần để sinh SVG. File workflow đi kèm: `.github/workflows/snake.yml`.
 
 ---
 
