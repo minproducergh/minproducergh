@@ -96,3 +96,41 @@ Mình là **IT tự do, tự chủ**, 5 năm làm phần mềm. Ban ngày dạy 
 </picture>
 
 </div>
+---
+
+## Một chút văn chương
+
+> Có những tài khoản chết đi, nhưng người viết code thì không.
+>
+> `minproducer` đã khép lại. `minproducergh` mở ra như một chương mới, vẫn bàn tay ấy, vẫn những đêm thức trắng ấy, vẫn niềm tin rằng một công cụ nhỏ, làm tử tế, có thể đỡ đần được rất nhiều người.
+>
+> Ban ngày mình đứng trên bục giảng, kể cho học trò nghe những câu chuyện đã qua hàng trăm năm. Ban đêm mình ngồi trước màn hình, viết những dòng code cho ngày mai. Giữa hai thế giới ấy là một con đường dài Đà Nẵng — Hội An, nơi mình lái xe, nghe mưa rơi trên kính, và nghĩ ra những ý tưởng không ai thuê mình làm.
+>
+> Mình không thuộc về công ty nào. Mình thuộc về những việc mình tự chọn, những sản phẩm mình tự nuôi, và những người dùng đầu tiên tin tưởng một thứ còn đang dang dở.
+>
+> Nếu bạn ghé qua đây, cảm ơn bạn đã dừng lại. Hãy xem một dự án, để lại một ngôi sao, hoặc đơn giản là nhớ rằng ở đâu đó, có một người vẫn đang lặng lẽ xây tiếp.
+
+---
+
+## In English
+
+> Some accounts die. The person who writes the code does not.
+>
+> `minproducer` has closed. `minproducergh` opens like a new chapter — the same hands, the same sleepless nights, the same belief that a small tool, built with care, can carry a surprising number of people.
+>
+> By day I stand in a classroom, telling my students stories that happened hundreds of years ago. By night I sit in front of a screen, writing code for tomorrow. Between those two worlds runs the long road from Da Nang to Hoi An, where I drive, listen to rain on the windshield, and come up with ideas nobody hired me to build.
+>
+> I do not belong to any company. I belong to the work I choose, the products I raise myself, and the first users who trust something still unfinished.
+>
+> If you stopped by, thank you. Look at a project, leave a star, or simply remember that somewhere out there, someone is still quietly building.
+
+### What I build
+
+- **SuArena** — a learning-game platform for Vietnamese high-school students, History first
+- **ExamMixer AI** — automatic exam shuffling for teachers
+- **VieNeu Dub Studio** — Vietnamese AI dubbing, self-hosted at home
+- **Automation** — n8n and messaging agents for small businesses in Hoi An and Da Nang
+- **Home lab** — my own server, Caddy, Docker, Tailscale, everything self-run
+
+*Freelance software engineer, 5 years in. History teacher. Driver. Builder.*
+
